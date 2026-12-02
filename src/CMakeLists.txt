@@ -105,6 +105,7 @@ list(APPEND hyprfm_qml_module_args
         qml/FilePicker.qml
         qml/theme/Theme.qml
         qml/components/StatusBar.qml
+        qml/components/ResizeEdges.qml
         qml/components/OperationsBar.qml
         qml/components/Sidebar.qml
         qml/components/Breadcrumb.qml

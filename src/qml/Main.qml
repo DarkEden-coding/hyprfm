@@ -15,7 +15,7 @@ ApplicationWindow {
     minimumWidth: 760
     minimumHeight: 520
     visibility: Window.Windowed
-    title: "HyprFM"
+    title: "Files"
     color: "transparent"
     flags: Qt.platform.os === "linux" && runtimeFeatures.useIntegratedWindowControls
         ? (Qt.Window | Qt.FramelessWindowHint) : Qt.Window
@@ -4732,5 +4732,13 @@ ApplicationWindow {
             }
             pendingCloudCallbacks = remaining
         }
+    }
+
+    // Frameless on Plasma/GNOME: give the window resize edges.
+    Components.ResizeEdges {
+        window: root
+        visible: root.useIntegratedWindowControls
+            && root.visibility !== Window.Maximized
+            && root.visibility !== Window.FullScreen
     }
 }

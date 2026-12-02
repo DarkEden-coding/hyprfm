@@ -1,0 +1,20 @@
+# Ember: matches the island bar's "ember" palette (Custom Linux UI, islands/Theme.qml).
+[colors]
+base = "#211e1c"
+mantle = "#1b1918"
+crust = "#141211"
+surface = "#2a2624"
+overlay = "#3a3431"
+text = "#f6efe9"
+subtext = "#d9cfc7"
+muted = "#8a8f98"
+accent = "#ff8a3d"
+success = "#ffc94d"
+warning = "#ffb347"
+error = "#e8483b"
+
+[terminal]
+palette = [
+    "#2a2624", "#e8483b", "#b5c96a", "#ffc94d", "#ff8a3d", "#e87a6b", "#d9a066", "#d9cfc7",
+    "#3a3431", "#ff6a5c", "#c8dc7c", "#ffd770", "#ffa35f", "#f59486", "#e8b680", "#f6efe9",
+]

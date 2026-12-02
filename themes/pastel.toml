@@ -1,0 +1,20 @@
+# Pastel: matches the island bar's "pastel" lava palette (Custom Linux UI, islands/Theme.qml).
+[colors]
+base = "#241a36"
+mantle = "#1f1630"
+crust = "#160f22"
+surface = "#2f2242"
+overlay = "#3f2e56"
+text = "#fff4fb"
+subtext = "#e6d8ec"
+muted = "#a596b8"
+accent = "#f7b5d6"
+success = "#b5ead7"
+warning = "#ffcba4"
+error = "#ff8fa3"
+
+[terminal]
+palette = [
+    "#2f2242", "#ff8fa3", "#b5ead7", "#ffcba4", "#a8d8ff", "#f7b5d6", "#c7b3ff", "#e6d8ec",
+    "#3f2e56", "#ffa8b8", "#c8f2e3", "#ffd9ba", "#c0e3ff", "#fac8e1", "#d6c7ff", "#fff4fb",
+]
