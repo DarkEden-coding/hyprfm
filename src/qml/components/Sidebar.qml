@@ -110,7 +110,7 @@ Rectangle {
                 visible: config.sidebarHeader === "name"
                 anchors.horizontalCenter: parent.horizontalCenter
                 anchors.verticalCenter: parent.verticalCenter
-                text: "Hyprfm"
+                text: "Files"
                 color: Theme.text
                 font.pointSize: Theme.fontLarge
                 font.weight: Font.Bold

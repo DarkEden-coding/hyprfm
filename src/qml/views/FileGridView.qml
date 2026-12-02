@@ -54,7 +54,7 @@ GridView {
     // that many columns, so the default looks as it did on a typical window.
     // grid_fixed_columns brings back the old way: zoom is the column count
     // and the icons stretch to fill the width.
-    property int columnCount: 7
+    property int columnCount: 10
     readonly property int minColumns: 2
     readonly property int maxColumns: 12
     readonly property int minCellWidth: 140
