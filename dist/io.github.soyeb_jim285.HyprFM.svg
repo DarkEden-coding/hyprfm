@@ -1,34 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Files: ember folder on the island bar's dark surface (Custom Linux UI). -->
   <defs>
-    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#313244"/>
-      <stop offset="1" stop-color="#1e1e2e"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a2522"/>
+      <stop offset="1" stop-color="#1b1918"/>
     </linearGradient>
-    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#89b4fa"/>
-      <stop offset="1" stop-color="#cba6f7"/>
+    <linearGradient id="back" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8483b"/>
+      <stop offset="1" stop-color="#c63a2f"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffc94d"/>
+      <stop offset="0.55" stop-color="#ff8a3d"/>
+      <stop offset="1" stop-color="#e8483b"/>
     </linearGradient>
   </defs>
-
-
-  <!-- Folder (tab + body as one shape) -->
-  <path d="M10 30a10 10 0 0 1 10-10h22a8 8 0 0 1 6.4 3.2L54 30h56a8 8 0 0 1 8 8v66a8 8 0 0 1-8 8H18a8 8 0 0 1-8-8z" fill="url(#body)" stroke="url(#edge)" stroke-width="3" stroke-linejoin="round"/>
-  <!-- Tab divider -->
-  <path d="M11.5 40h105" stroke="url(#edge)" stroke-width="2" opacity="0.35"/>
-
-  <!-- File lines -->
-  <g stroke-linecap="round" stroke-width="5">
-    <path d="M28 58h36" stroke="#89b4fa"/>
-    <path d="M28 71h48" stroke="#cba6f7" opacity="0.8"/>
-    <path d="M28 84h30" stroke="#89b4fa" opacity="0.6"/>
-    <path d="M28 97h40" stroke="#cba6f7" opacity="0.4"/>
-  </g>
-
-  <!-- Grid dots -->
-  <g fill="#94e2d5">
-    <rect x="86" y="54" width="9" height="9" rx="2.5"/>
-    <rect x="99" y="54" width="9" height="9" rx="2.5" opacity="0.75"/>
-    <rect x="86" y="67" width="9" height="9" rx="2.5" opacity="0.75"/>
-    <rect x="99" y="67" width="9" height="9" rx="2.5" opacity="0.5"/>
-  </g>
+  <rect x="6" y="6" width="116" height="116" rx="30" fill="url(#bg)"/>
+  <rect x="6.5" y="6.5" width="115" height="115" rx="29.5" fill="none" stroke="#ffbf8c" stroke-opacity="0.18"/>
+  <path d="M26 42a8 8 0 0 1 8-8h18.5a8 8 0 0 1 5.7 2.4l5.6 5.6H94a8 8 0 0 1 8 8v8H26z" fill="url(#back)"/>
+  <rect x="30" y="46" width="68" height="20" rx="4" fill="#f6efe9" fill-opacity="0.9"/>
+  <path d="M22 60a8 8 0 0 1 8-8h68a8 8 0 0 1 8 8v28a10 10 0 0 1-10 10H32a10 10 0 0 1-10-10z" fill="url(#front)"/>
+  <rect x="50" y="64" width="28" height="5" rx="2.5" fill="#2a1208" fill-opacity="0.35"/>
 </svg>

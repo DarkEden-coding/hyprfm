@@ -320,6 +320,14 @@ install(FILES "${CMAKE_SOURCE_DIR}/dist/io.github.soyeb_jim285.HyprFM.desktop"
     DESTINATION share/applications)
 install(FILES "${CMAKE_SOURCE_DIR}/dist/io.github.soyeb_jim285.HyprFM.svg"
     DESTINATION share/icons/hicolor/scalable/apps)
+# A stale icon-theme.cache hides the new icon from Qt apps (the dock showed a
+# blank slot), so refresh it if one exists. Packagers' triggers do this for /usr.
+install(CODE [[
+    set(_cache "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/share/icons/hicolor")
+    if(EXISTS "${_cache}/icon-theme.cache")
+        execute_process(COMMAND gtk-update-icon-cache -f -t --ignore-theme-index "${_cache}")
+    endif()
+]])
 install(FILES "${CMAKE_SOURCE_DIR}/dist/io.github.soyeb_jim285.HyprFM.metainfo.xml"
     DESTINATION share/metainfo)
 
